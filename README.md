@@ -121,6 +121,7 @@ The risk engine uses severity and potential exposure factors to prioritize remed
 ### Prerequisites
 
 - Python and Git installed locally
+- Download AWS CLI v2
 - An AWS account you are authorized to assess
 - AWS credentials configured through the AWS credential provider used by `aws_connector/aws_client.py`
 - Least-privilege permissions for the required discovery and assessment APIs
