@@ -19,6 +19,8 @@ CloudGuard is a Python-based Cloud Security Posture Management (CSPM) and Govern
 
 Unlike a findings-only scanner, CloudGuard distinguishes verified passing checks from violations, execution errors and unevaluated resources. Its interactive Streamlit dashboard and downloadable PDF report connect technical security assessment with governance and audit workflows.
 
+<img width="1851" height="930" alt="posture-dashboard" src="https://github.com/user-attachments/assets/6deebb9f-e843-4dc6-9295-4dc327c87df0" />
+
 | Security coverage | Control intelligence | Reporting |
 | :--- | :--- | :--- |
 | 5 scanner categories | 15 technical check types | Interactive dashboard |
