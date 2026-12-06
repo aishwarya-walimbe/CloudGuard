@@ -1,0 +1,8 @@
+[theme]
+base="light"
+primaryColor="#4f46e5"
+backgroundColor="#f7faff"
+secondaryBackgroundColor="#ffffff"
+textColor="#17254b"
+font="sans serif"
+runOnSave = true

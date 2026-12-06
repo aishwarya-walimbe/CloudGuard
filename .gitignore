@@ -1,0 +1,51 @@
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# AWS credentials and sensitive information
+.aws/
+.env
+.env.*
+credentials
+credentials.json
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Account registry, inventory and assessment snapshots
+data/
+registry.json
+reports/
+logs/
+*.pdf
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Locally populated IAM policies
+trust_policy.json
+source_assume_role_policy.json
+
+# Backup and temporary files
+*_backup.py
+*.bak
+*.zip
+*.tmp
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

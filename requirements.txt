@@ -1,0 +1,7 @@
+boto3
+botocore[crt]
+streamlit
+pandas
+plotly
+openpyxl
+python-dotenv
