@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/cloudguard.svg" width="104" alt="CloudGuard cloud and shield logo" />
+  <img src="assests/cloudguard.svg" width="104" alt="CloudGuard cloud and shield logo" />
   <h1>CloudGuard</h1>
   <p><strong>AWS Security Posture & Compliance Intelligence</strong></p>
   <p>Discover cloud assets. Validate security controls. Prioritize risk. Deliver audit-ready evidence.</p>
